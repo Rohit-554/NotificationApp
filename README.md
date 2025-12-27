@@ -1,4 +1,8 @@
 # NotificationApp
+![Kotlin Version](https://img.shields.io/badge/Kotlin-2.3.0-blue)
+![Compose Multiplatform Version](https://img.shields.io/badge/Compose%20Multiplatform-1.9.3-green)
+![iOS Version](https://img.shields.io/badge/iOS-26.2-orange)
+
 
 ## Overview
 NotificationApp is a Kotlin Multiplatform (KMP) project designed to demonstrate the use of notifications across multiple platforms, including Android and iOS.
@@ -9,10 +13,6 @@ NotificationApp is a Kotlin Multiplatform (KMP) project designed to demonstrate 
 - Dependency injection with Koin.
 - Notification handling.
 
-## Badges
-![Kotlin Version](https://img.shields.io/badge/Kotlin-2.3.0-blue)
-![Compose Multiplatform Version](https://img.shields.io/badge/Compose%20Multiplatform-1.9.3-green)
-![iOS Version](https://img.shields.io/badge/iOS-26.2-orange)
 
 ## Requirements
 - Android Compile SDK: 36
